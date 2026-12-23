@@ -5,7 +5,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=3000&pause=800&color=00C2FF&center=true&vCenter=true&width=850&lines=Hey!+I'm+Fauzan+%F0%9F%91%8B;Android+Developer+with+Kotlin;Exploring+Computer+Vision+%26+Health-Tech;Building+technology+with+real-world+impact" alt="Typing introduction"/>
 
   <p>
-    <a href="mailto:ardi99e@gmail.com">
+    <a href="mailto:fauzanrofif.a@gmail.com">
       <img src="https://img.shields.io/badge/Gmail-ardi99e%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
     </a>
     <a href="https://github.com/FauzanRAY-STAR?tab=repositories">
