@@ -6,7 +6,7 @@
 
   <p>
     <a href="mailto:fauzanrofif.a@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-ardi99e%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+      <img src="https://img.shields.io/badge/Gmail-fauzanrofif.a%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
     </a>
     <a href="https://github.com/FauzanRAY-STAR?tab=repositories">
       <img src="https://img.shields.io/badge/GitHub-My_Repositories-0B1F3A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories"/>
@@ -86,7 +86,7 @@ Open for **Android Development** · **Computer Vision** · **Health-Tech** · Co
 
 <br/>
 
-<a href="mailto:ardi99e@gmail.com"><img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/></a>
+<a href="mailto:fauzanrofif.a@gmail.com"><img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/></a>
 <a href="https://github.com/FauzanRAY-STAR"><img src="https://img.shields.io/badge/Follow_on_GitHub-0B1F3A?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub"/></a>
 
 </div>
